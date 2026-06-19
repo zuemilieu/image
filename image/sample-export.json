@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "filename": "1734200000000_cat.jpg",
+    "source_url": "https://example.com/cat.jpg",
+    "file_path": "/uploads/1734200000000_cat.jpg",
+    "file_type": "jpg",
+    "file_size": 184320,
+    "hash": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+    "perceptual_hash": "ffd8ffe000104a46",
+    "duplicate": 0,
+    "status": "keep",
+    "tags": "animal,cat",
+    "notes": "Good quality",
+    "created_at": "2026-06-18 12:00:00",
+    "updated_at": "2026-06-18 12:05:00"
+  }
+]

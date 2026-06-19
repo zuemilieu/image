@@ -1,0 +1,5 @@
+node_modules
+server/uploads
+server/data
+dist
+.DS_Store
